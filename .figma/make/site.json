@@ -1,7 +1,15 @@
 {
   "title": "UseLess Orchestra",
+  "description": "문 닫는 소리, 물소리, 고양이 울음처럼 쓸모없는 일상 소리를 박자에 얹어 나만의 곡을 만들고 공연으로 감상하는 인터랙티브 웹 리듬 메이커. UX미디어스튜디오 중간 프로젝트, 노윤아.",
+  "language": "ko",
   "robots": {
-    "index": false
+    "index": true
+  },
+  "openGraph": {
+    "image": "https://nya0413.github.io/UselessOrchestra/thumbnail.jpg"
+  },
+  "customScripts": {
+    "headEnd": "<meta name=\"author\" content=\"노윤아 (Noh Yun Ah)\" />\n    <meta name=\"keywords\" content=\"UseLess Orchestra, 일상 소리, 사운드, 리듬 메이커, 인터랙션, 웹 인터랙티브, UX미디어스튜디오\" />\n    <meta name=\"copyright\" content=\"© 2026 노윤아. All rights reserved.\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:url\" content=\"https://nya0413.github.io/UselessOrchestra/\" />\n    <link rel=\"canonical\" href=\"https://nya0413.github.io/UselessOrchestra/\" />"
   },
   "accessibility": {
     "addBypassLinks": false,
